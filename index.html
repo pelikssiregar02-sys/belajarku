@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IPA Kelas VII — Gerak dan Gaya</title>
+<style>
+:root{--navy:#15324b;--blue:#247ba0;--teal:#70c1b3;--yellow:#f3c969;--cream:#f7f8f3;--ink:#203040;--muted:#607080;--white:#fff;--shadow:0 12px 30px rgba(21,50,75,.10)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+header{background:linear-gradient(125deg,#15324b,#247ba0);color:white;padding:42px 20px 36px}
+.hero{max-width:1080px;margin:auto}.eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:.78rem;font-weight:bold;color:#cceee8}
+h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.1;margin:10px 0}header p{max-width:700px;color:#e7f4f7;font-size:1.08rem}
+nav{position:sticky;top:0;z-index:10;background:#fff;box-shadow:0 3px 14px #15324b16;overflow-x:auto}
+.navinner{max-width:1080px;margin:auto;display:flex;gap:6px;padding:10px 16px;white-space:nowrap}
+nav a{color:var(--navy);text-decoration:none;padding:9px 12px;border-radius:20px;font-size:.9rem;font-weight:bold}nav a:hover{background:#e7f4f7}
+main{max-width:1080px;margin:28px auto;padding:0 18px 60px}
+section{scroll-margin-top:80px;margin:26px 0;background:white;border-radius:18px;padding:clamp(20px,4vw,32px);box-shadow:var(--shadow)}
+h2{color:var(--navy);margin:0 0 14px;font-size:1.65rem}h3{color:var(--blue);margin:20px 0 8px}
+.lead{font-size:1.05rem;color:var(--muted);margin-top:-4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.card{background:#f3f8f7;border:1px solid #e0eeeb;border-radius:14px;padding:17px}
+.card strong{color:var(--navy)}.visual{font-size:2rem;display:block;margin-bottom:6px}
+.callout{border-left:5px solid var(--yellow);background:#fff8e5;padding:14px 17px;border-radius:8px;margin:16px 0}
+.formula{background:#15324b;color:white;padding:16px 20px;border-radius:12px;font-size:1.25rem;font-weight:bold;text-align:center;margin:14px 0}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:.95rem}th,td{padding:11px;border:1px solid #dce5e8;text-align:left}th{background:#eaf3f5;color:var(--navy)}
+button{border:0;border-radius:10px;background:var(--blue);color:white;padding:11px 17px;font-weight:bold;cursor:pointer}button:hover{filter:brightness(.92)}button.secondary{background:#e7f0f2;color:var(--navy)}
+input,select{padding:10px;border:1px solid #bdcbd1;border-radius:9px;font:inherit;max-width:100%}
+.calc{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.result{font-weight:bold;color:#16705d;min-height:28px;margin-top:10px}
+.question{padding:16px;border:1px solid #dce5e8;border-radius:13px;margin:14px 0}.question p{margin:0 0 10px;font-weight:bold}
+.option{display:block;margin:7px 0;font-weight:normal;cursor:pointer}.feedback{margin-top:8px;font-weight:bold}
+details{background:#f7faf9;border-radius:10px;padding:12px 15px;margin:10px 0}summary{cursor:pointer;font-weight:bold;color:var(--navy)}
+footer{text-align:center;padding:25px;color:var(--muted);font-size:.9rem}
+.pill{display:inline-block;background:#dff3ee;color:#176253;padding:4px 10px;border-radius:20px;font-size:.8rem;font-weight:bold}
+@media(max-width:600px){header{padding:32px 18px}section{padding:20px}th,td{padding:8px;font-size:.88rem}}
+</style>
+</head>
+<body>
+<header>
+ <div class="hero">
+  <div class="eyebrow">Bahan belajar interaktif • IPA kelas VII SMP</div>
+  <h1>GERAK DAN GAYA</h1>
+  <p>Kenali bagaimana benda bergerak, mengapa geraknya berubah, dan bagaimana gaya bekerja dalam kehidupan sehari-hari.</p>
+  <span class="pill">Amati • Pahami • Coba • Refleksikan</span>
+ </div>
+</header>
+<nav><div class="navinner">
+ <a href="#tujuan">Tujuan</a><a href="#gerak">Gerak</a><a href="#kecepatan">Kelajuan</a><a href="#gaya">Gaya</a><a href="#hukum">Hukum Newton</a><a href="#latihan">Latihan</a><a href="#refleksi">Refleksi</a>
+</div></nav>
+<main>
+<section id="tujuan">
+ <h2>1. Tujuan Pembelajaran</h2>
+ <p>Setelah mempelajari materi ini, murid diharapkan mampu:</p>
+ <div class="grid">
+  <div class="card"><span class="visual">🧭</span><strong>Menjelaskan gerak</strong><br>Menentukan apakah benda bergerak berdasarkan titik acuan.</div>
+  <div class="card"><span class="visual">⏱️</span><strong>Menghitung kelajuan</strong><br>Menggunakan jarak dan waktu untuk menyelesaikan masalah sederhana.</div>
+  <div class="card"><span class="visual">🧲</span><strong>Menganalisis gaya</strong><br>Menjelaskan pengaruh gaya terhadap gerak dan bentuk benda.</div>
+  <div class="card"><span class="visual">🚀</span><strong>Menerapkan konsep</strong><br>Menghubungkan Hukum Newton dengan peristiwa sehari-hari.</div>
+ </div>
+</section>
+
+<section id="gerak">
+ <h2>2. Apa Itu Gerak?</h2>
+ <p class="lead">Gerak adalah perubahan posisi suatu benda terhadap titik acuan dalam selang waktu tertentu.</p>
+ <div class="grid">
+  <div class="card"><span class="visual">🚌</span><strong>Contoh: penumpang bus</strong><p>Penumpang yang duduk tampak diam terhadap kursi bus, tetapi bergerak terhadap pohon di pinggir jalan.</p></div>
+  <div class="card"><span class="visual">🚶</span><strong>Contoh: berjalan</strong><p>Seseorang yang berjalan mengalami perubahan posisi terhadap lantai atau bangunan di sekitarnya.</p></div>
+ </div>
+ <div class="callout"><strong>Ingat!</strong> Gerak bergantung pada titik acuan. Satu benda dapat tampak diam terhadap satu acuan, tetapi bergerak terhadap acuan lain.</div>
+ <h3>Jarak dan perpindahan</h3>
+ <table><tr><th>Jarak</th><th>Perpindahan</th></tr>
+ <tr><td>Total panjang lintasan yang ditempuh.</td><td>Perubahan posisi dari titik awal ke titik akhir beserta arahnya.</td></tr>
+ <tr><td>Besaran skalar (tidak memiliki arah).</td><td>Besaran vektor (memiliki arah).</td></tr></table>
+ <p><strong>Contoh:</strong> Rani berjalan 3 m ke timur, lalu 3 m ke barat hingga kembali ke titik awal. Jaraknya 6 m, sedangkan perpindahannya 0 m.</p>
+</section>
+
+<section id="kecepatan">
+ <h2>3. Kelajuan</h2>
+ <p>Kelajuan menyatakan seberapa jauh benda bergerak dalam setiap satuan waktu.</p>
+ <div class="formula">Kelajuan = Jarak ÷ Waktu</div>
+ <p>Satuan yang sering digunakan adalah meter per sekon (m/s) atau kilometer per jam (km/jam).</p>
+ <div class="card">
+  <strong>Contoh soal</strong>
+  <p>Sebuah sepeda menempuh jarak 120 meter selama 20 sekon. Berapa kelajuannya?</p>
+  <p>Penyelesaian: kelajuan = 120 ÷ 20 = <strong>6 m/s</strong>.</p>
+ </div>
+ <h3>Coba kalkulator kelajuan</h3>
+ <div class="calc">
+  <label>Jarak (meter)<br><input id="distance" type="number" min="0" placeholder="Contoh: 120"></label>
+  <label>Waktu (sekon)<br><input id="time" type="number" min="0" placeholder="Contoh: 20"></label>
+  <button onclick="calculateSpeed()">Hitung</button>
+ </div>
+ <div class="result" id="speedResult" aria-live="polite"></div>
+</section>
+
+<section id="gaya">
+ <h2>4. Mengenal Gaya</h2>
+ <p class="lead">Gaya adalah tarikan atau dorongan yang dapat memengaruhi keadaan gerak atau bentuk benda. Satuan gaya adalah newton (N).</p>
+ <div class="grid">
+  <div class="card"><span class="visual">🛒</span><strong>Gaya otot</strong><br>Mendorong troli atau mengangkat tas.</div>
+  <div class="card"><span class="visual">🧲</span><strong>Gaya magnet</strong><br>Magnet menarik benda tertentu yang mengandung besi.</div>
+  <div class="card"><span class="visual">🍎</span><strong>Gaya gravitasi</strong><br>Buah jatuh menuju permukaan bumi.</div>
+  <div class="card"><span class="visual">🪵</span><strong>Gaya gesek</strong><br>Gesekan antara ban dan jalan membantu kendaraan mencengkeram permukaan.</div>
+  <div class="card"><span class="visual">🪢</span><strong>Gaya pegas</strong><br>Ketika pegas ditekan atau ditarik, pegas dapat kembali ke bentuk semula.</div>
+  <div class="card"><span class="visual">💧</span><strong>Gaya apung</strong><br>Air memberikan gaya ke atas pada benda yang berada di dalamnya.</div>
+ </div>
+ <h3>Pengaruh gaya terhadap benda</h3>
+ <ul>
+  <li>Membuat benda diam menjadi bergerak.</li>
+  <li>Menghentikan atau memperlambat benda bergerak.</li>
+  <li>Mengubah arah gerak benda.</li>
+  <li>Mengubah kecepatan benda.</li>
+  <li>Mengubah bentuk benda.</li>
+ </ul>
+ <div class="callout"><strong>Contoh berpikir:</strong> Mengapa bola yang menggelinding akhirnya berhenti? Salah satu penyebabnya adalah gaya gesek antara bola dan permukaan lantai.</div>
+</section>
+
+<section id="hukum">
+ <h2>5. Hukum Newton tentang Gerak</h2>
+ <h3>Hukum I Newton — Kelembaman</h3>
+ <p>Benda akan mempertahankan keadaan diam atau gerak lurus beraturan jika resultan gaya yang bekerja padanya sama dengan nol.</p>
+ <p><strong>Contoh:</strong> Ketika bus direm mendadak, tubuh penumpang cenderung bergerak ke depan karena kelembaman.</p>
+ <h3>Hukum II Newton — Hubungan gaya, massa, dan percepatan</h3>
+ <p>Percepatan benda dipengaruhi oleh resultan gaya dan massa benda. Semakin besar gaya resultan, semakin besar percepatan jika massanya tetap. Semakin besar massa, semakin kecil percepatan jika gayanya tetap.</p>
+ <div class="formula">F = m × a</div>
+ <p>F = gaya (N), m = massa (kg), a = percepatan (m/s²).</p>
+ <div class="card"><strong>Contoh:</strong> Benda bermassa 2 kg mengalami percepatan 3 m/s². Gaya resultannya adalah F = 2 × 3 = <strong>6 N</strong>.</div>
+ <h3>Hukum III Newton — Aksi dan reaksi</h3>
+ <p>Jika benda A memberikan gaya pada benda B, benda B memberikan gaya yang sama besar tetapi berlawanan arah pada benda A. Kedua gaya bekerja pada dua benda yang berbeda.</p>
+ <p><strong>Contoh:</strong> Saat seseorang mendorong dinding, dinding juga memberikan gaya dorong pada orang tersebut.</p>
+</section>
+
+<section id="latihan">
+ <h2>6. Tantangan Pemahaman</h2>
+ <p class="lead">Pilih satu jawaban paling tepat. Setelah memilih, tekan tombol periksa untuk melihat umpan balik.</p>
+ <div class="question" data-answer="B">
+  <p>1. Dito duduk di dalam bus yang sedang melaju. Terhadap kursi bus, Dito tampak diam. Terhadap pohon di pinggir jalan, Dito bergerak. Kesimpulan yang tepat adalah …</p>
+  <label class="option"><input type="radio" name="q1" value="A"> A. Gerak tidak dipengaruhi titik acuan.</label>
+  <label class="option"><input type="radio" name="q1" value="B"> B. Gerak ditentukan berdasarkan titik acuan.</label>
+  <label class="option"><input type="radio" name="q1" value="C"> C. Dito selalu berada dalam keadaan diam.</label>
+  <label class="option"><input type="radio" name="q1" value="D"> D. Pohon bergerak mengikuti bus.</label>
+  <div class="feedback" id="f1"></div>
+ </div>
+ <div class="question" data-answer="C">
+  <p>2. Siti bersepeda sejauh 150 meter dalam waktu 30 sekon. Kelajuan rata-ratanya adalah …</p>
+  <label class="option"><input type="radio" name="q2" value="A"> A. 3 m/s</label>
+  <label class="option"><input type="radio" name="q2" value="B"> B. 4 m/s</label>
+  <label class="option"><input type="radio" name="q2" value="C"> C. 5 m/s</label>
+  <label class="option"><input type="radio" name="q2" value="D"> D. 6 m/s</label>
+  <div class="feedback" id="f2"></div>
+ </div>
+ <div class="question" data-answer="A">
+  <p>3. Bola yang menggelinding di lantai lama-kelamaan berhenti. Gaya yang paling berperan menyebabkan bola melambat adalah …</p>
+  <label class="option"><input type="radio" name="q3" value="A"> A. Gaya gesek</label>
+  <label class="option"><input type="radio" name="q3" value="B"> B. Gaya magnet</label>
+  <label class="option"><input type="radio" name="q3" value="C"> C. Gaya listrik</label>
+  <label class="option"><input type="radio" name="q3" value="D"> D. Gaya pegas</label>
+  <div class="feedback" id="f3"></div>
+ </div>
+ <div class="question" data-answer="D">
+  <p>4. Dua troli memiliki massa berbeda. Keduanya didorong dengan gaya resultan yang sama. Troli yang massanya lebih kecil akan …</p>
+  <label class="option"><input type="radio" name="q4" value="A"> A. Memiliki percepatan lebih kecil.</label>
+  <label class="option"><input type="radio" name="q4" value="B"> B. Selalu bergerak dengan kelajuan sama.</label>
+  <label class="option"><input type="radio" name="q4" value="C"> C. Tidak mengalami perubahan gerak.</label>
+  <label class="option"><input type="radio" name="q4" value="D"> D. Memiliki percepatan lebih besar.</label>
+  <div class="feedback" id="f4"></div>
+ </div>
+ <div class="question" data-answer="B">
+  <p>5. Saat berenang, seseorang mendorong air ke belakang dan tubuhnya bergerak ke depan. Peristiwa ini menunjukkan …</p>
+  <label class="option"><input type="radio" name="q5" value="A"> A. Hukum I Newton</label>
+  <label class="option"><input type="radio" name="q5" value="B"> B. Hukum III Newton</label>
+  <label class="option"><input type="radio" name="q5" value="C"> C. Hukum gravitasi saja</label>
+  <label class="option"><input type="radio" name="q5" value="D"> D. Tidak ada gaya yang bekerja</label>
+  <div class="feedback" id="f5"></div>
+ </div>
+ <button onclick="checkQuiz()">Periksa Jawaban</button>
+ <button class="secondary" onclick="resetQuiz()">Ulangi</button>
+ <div class="result" id="quizResult" aria-live="polite"></div>
+ <h3>Tantangan uraian</h3>
+ <ol>
+  <li>Jelaskan mengapa penumpang cenderung terdorong ke depan ketika kendaraan direm mendadak. Hubungkan jawabanmu dengan Hukum Newton.</li>
+  <li>Dua benda didorong dengan gaya resultan yang sama, tetapi massanya berbeda. Analisis benda mana yang memiliki percepatan lebih besar dan jelaskan alasanmu.</li>
+ </ol>
+ <details><summary>Lihat pedoman jawaban uraian</summary>
+  <p><strong>Nomor 1:</strong> Tubuh penumpang cenderung mempertahankan keadaan geraknya (kelembaman), sesuai Hukum I Newton. Ketika kendaraan melambat, tubuh masih cenderung bergerak ke depan.</p>
+  <p><strong>Nomor 2:</strong> Benda bermassa lebih kecil memiliki percepatan lebih besar jika resultan gaya sama, sesuai hubungan F = m × a pada Hukum II Newton.</p>
+ </details>
+</section>
+
+<section id="refleksi">
+ <h2>7. Refleksi Belajar</h2>
+ <p>Lengkapi refleksi berikut secara lisan atau tulis di buku catatan.</p>
+ <ol>
+  <li>Konsep apa yang paling mudah saya pahami hari ini?</li>
+  <li>Apa perbedaan jarak dan perpindahan?</li>
+  <li>Sebutkan satu contoh gaya yang kamu temukan di rumah atau sekolah.</li>
+  <li>Bagian mana yang masih perlu saya pelajari kembali?</li>
+ </ol>
+ <div class="callout"><strong>Pesan pembelajaran:</strong> Gerak dan gaya selalu kita temukan dalam kehidupan sehari-hari. Dengan mengamati, bertanya, dan mencoba, kita dapat memahami bagaimana dunia di sekitar kita bekerja.</div>
+</section>
+</main>
+<footer>Media belajar IPA Kelas VII SMP • Materi Gerak dan Gaya</footer>
+<script>
+function calculateSpeed(){
+ const d=Number(document.getElementById('distance').value),t=Number(document.getElementById('time').value),out=document.getElementById('speedResult');
+ if(document.getElementById('distance').value===''||document.getElementById('time').value===''||d<0||t<=0){out.textContent='Masukkan jarak ≥ 0 dan waktu lebih dari 0.';return;}
+ out.textContent='Kelajuan = '+d+' ÷ '+t+' = '+(d/t).toLocaleString('id-ID',{maximumFractionDigits:2})+' m/s';
+}
+function checkQuiz(){
+ let score=0;
+ for(let i=1;i<=5;i++){
+  const chosen=document.querySelector('input[name="q'+i+'"]:checked'),box=document.getElementById('f'+i);
+  const answer=document.querySelector('.question:nth-of-type('+i+')')?.dataset.answer;
+  const correct=['B','C','A','D','B'][i-1];
+  if(!chosen){box.textContent='Belum dijawab.';box.style.color='#9a6400';}
+  else if(chosen.value===correct){score++;box.textContent='Benar! Bagus, alasanmu perlu sesuai konsep yang dipelajari.';box.style.color='#16705d';}
+  else{box.textContent='Belum tepat. Coba baca kembali materi dan analisis pertanyaannya.';box.style.color='#b33b36';}
+ }
+ document.getElementById('quizResult').textContent='Skor: '+score+' dari 5 jawaban benar ('+(score*20)+'%).';
+}
+function resetQuiz(){
+ document.querySelectorAll('input[type=radio]').forEach(x=>x.checked=false);
+ for(let i=1;i<=5;i++)document.getElementById('f'+i).textContent='';
+ document.getElementById('quizResult').textContent='';
+}
+</script>
+</body>
+</html>
